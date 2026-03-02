@@ -1,0 +1,129 @@
+{
+  "identity": {
+    "name": "EVS Services",
+    "mission": "Excellence in professional cleaning and maintenance for B2B sectors.",
+    "tone": "Professional, Trustworthy, Minimalist, High-End, Efficient",
+    "target_audience": "Corporate Offices, Luxury Retail, Industry, Events, Agro-food"
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Manrope, sans-serif",
+      "body": "Inter, sans-serif"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-tight",
+      "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "body_large": "text-lg md:text-xl leading-relaxed text-muted-foreground",
+      "body": "text-base leading-relaxed text-muted-foreground",
+      "caption": "text-sm font-medium uppercase tracking-widest text-muted-foreground"
+    }
+  },
+  "colors": {
+    "primary": {
+      "name": "Royal Deep Blue",
+      "hex": "#0F172A",
+      "tailwind": "bg-slate-900 text-white"
+    },
+    "secondary": {
+      "name": "Vibrant Violet",
+      "hex": "#7C3AED",
+      "tailwind": "text-violet-600 bg-violet-600"
+    },
+    "accent": {
+      "name": "Clean Teal",
+      "hex": "#14B8A6",
+      "tailwind": "text-teal-500"
+    },
+    "background": {
+      "default": "#FFFFFF",
+      "subtle": "#F8FAFC",
+      "dark": "#020617"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#64748B",
+      "inverted": "#FFFFFF"
+    }
+  },
+  "layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-20 md:py-32",
+    "grid_system": "grid grid-cols-1 md:grid-cols-12 gap-8",
+    "bento_grid": {
+      "hero_item": "col-span-1 md:col-span-8 row-span-2",
+      "standard_item": "col-span-1 md:col-span-4",
+      "tall_item": "col-span-1 md:col-span-4 row-span-2"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-slate-900 text-white hover:bg-slate-800 rounded-full px-8 py-4 font-medium transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1",
+      "secondary": "bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 rounded-full px-8 py-4 font-medium transition-all duration-300",
+      "ghost": "text-slate-600 hover:text-slate-900 font-medium transition-colors"
+    },
+    "cards": {
+      "style": "bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all duration-300 p-8",
+      "glass": "bg-white/80 backdrop-blur-xl border border-white/20 shadow-xl"
+    },
+    "inputs": {
+      "style": "bg-slate-50 border-slate-200 focus:border-violet-500 focus:ring-violet-500 rounded-lg px-4 py-3 w-full transition-all"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-md bg-white/70 border border-white/20",
+    "gradients": {
+      "hero_overlay": "bg-gradient-to-r from-slate-900/90 to-slate-900/40",
+      "subtle_glow": "bg-gradient-to-tr from-violet-500/10 via-transparent to-teal-500/10"
+    },
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "hover": "shadow-[0_8px_30px_rgb(0,0,0,0.08)]"
+    }
+  },
+  "image_urls": {
+    "hero_background": "https://images.unsplash.com/photo-1771678040857-51d00a11be7a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBicmlnaHQlMjBvZmZpY2UlMjBpbnRlcmlvciUyMGVtcHR5fGVufDB8fHx8MTc3MjQ1NDcyNHww&ixlib=rb-4.1.0&q=85",
+    "services": {
+      "office": "https://images.unsplash.com/photo-1771678040129-477a44bd37ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBicmlnaHQlMjBvZmZpY2UlMjBpbnRlcmlvciUyMGVtcHR5fGVufDB8fHx8MTc3MjQ1NDcyNHww&ixlib=rb-4.1.0&q=85",
+      "industrial": "https://images.unsplash.com/photo-1771531072574-af6ed6b954c0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwd2FyZWhvdXNlJTIwY2xlYW5pbmclMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzI0NTQ3Mjh8MA&ixlib=rb-4.1.0&q=85",
+      "retail": "https://images.unsplash.com/photo-1758448500717-2e4bcd79108b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjByZXRhaWwlMjBzdG9yZSUyMGludGVyaW9yJTIwYnJpZ2h0fGVufDB8fHx8MTc3MjQ1NDczM3ww&ixlib=rb-4.1.0&q=85",
+      "window": "https://images.unsplash.com/photo-1762087021974-b0729f37a8fe?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHx3aW5kb3clMjBjbGVhbmluZyUyMHNreXNjcmFwZXIlMjBwcm9mZXNzaW9uYWx8ZW58MHx8fHwxNzcyNDU0NzM4fDA&ixlib=rb-4.1.0&q=85"
+    },
+    "team": {
+      "worker_action": "https://images.unsplash.com/photo-1544203557-7d71ca34c635?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwyfHxjb21tZXJjaWFsJTIwY2xlYW5pbmclMjBzZXJ2aWNlJTIwd29ya2VyJTIwcHJvZmVzc2lvbmFsfGVufDB8fHx8MTc3MjQ1NDcyMXww&ixlib=rb-4.1.0&q=85",
+      "worker_portrait": "https://images.unsplash.com/photo-1631583087025-b5a5f6f235ad?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwzfHxjb21tZXJjaWFsJTIwY2xlYW5pbmclMjBzZXJ2aWNlJTIwd29ya2VyJTIwcHJvZmVzc2lvbmFsfGVufDB8fHx8MTc3MjQ1NDcyMXww&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use 'Manrope' for all headings to ensure a modern, technical yet approachable feel.",
+    "Implement a 'Bento Grid' layout for the Services section to break monotony.",
+    "Use the 'Royal Deep Blue' as the primary brand anchor, but keep the overall site 80% white/light grey for that 'clean' feeling.",
+    "For the 'Secteurs' page, use high-quality images with a slight dark overlay and white text to make them pop.",
+    "The Extranet should feel like a SaaS dashboard: clean sidebar, white cards, subtle shadows, no heavy gradients.",
+    "Ensure all buttons have a subtle hover lift animation (-translate-y-1).",
+    "Use Lucide React icons with thin strokes (stroke-width={1.5}) for elegance.",
+    "Add a 'Get a Quote' floating action button or prominent header button.",
+    "Use the provided image URLs for their respective sections. Do not use placeholders."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts",
+    "Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
