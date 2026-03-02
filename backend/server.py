@@ -223,7 +223,8 @@ async def submit_contact(contact: ContactRequest):
     }
     
     await db.contacts.insert_one(contact_doc)
-    del contact_doc["_id"] if "_id" in contact_doc else None
+    if "_id" in contact_doc:
+        del contact_doc["_id"]
     
     return ContactResponse(**contact_doc)
 
