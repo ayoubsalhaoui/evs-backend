@@ -140,9 +140,7 @@ const SecteursPage = () => {
               <div
                 key={sector.id}
                 id={sector.id}
-                className={`grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ${
-                  index % 2 === 1 ? 'lg:flex-row-reverse' : ''
-                }`}
+                className={`grid grid-cols-1 gap-12 items-center`}
                 data-testid={`sector-${sector.id}`}
               >
                 {/* Content */}
