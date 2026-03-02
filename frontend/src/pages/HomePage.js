@@ -266,40 +266,6 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-24 md:py-32 bg-slate-900 relative overflow-hidden" data-testid="cta-section">
-        {/* Decorative elements */}
-        <div className="absolute top-0 left-0 w-96 h-96 bg-violet-600/20 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 right-0 w-96 h-96 bg-teal-600/20 rounded-full blur-3xl" />
-        
-        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
-            Prêt à transformer vos espaces ?
-          </h2>
-          <p className="text-xl text-slate-400 mb-10 max-w-2xl mx-auto">
-            Contactez-nous dès aujourd'hui pour un devis gratuit et personnalisé. 
-            Réponse garantie sous 24 heures.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              to="/contact"
-              className="btn-violet flex items-center justify-center gap-2"
-              data-testid="cta-devis"
-            >
-              Demander un devis gratuit
-              <ChevronRight size={18} strokeWidth={2} />
-            </Link>
-            <a
-              href="tel:+33184160305"
-              className="btn-secondary flex items-center justify-center gap-2"
-              data-testid="cta-phone"
-            >
-              <Phone size={18} strokeWidth={1.5} />
-              01 84 16 03 05
-            </a>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };

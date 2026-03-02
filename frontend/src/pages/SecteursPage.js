@@ -146,7 +146,7 @@ const SecteursPage = () => {
                 data-testid={`sector-${sector.id}`}
               >
                 {/* Content */}
-                <div className={index % 2 === 1 ? 'lg:order-2' : ''}>
+                <div className="lg:col-span-2">
                   <div className="flex items-center gap-4 mb-6">
                     <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-100 to-teal-50 flex items-center justify-center">
                       <sector.icon size={28} strokeWidth={1.5} className="text-violet-600" />
@@ -161,7 +161,7 @@ const SecteursPage = () => {
                     {sector.description}
                   </p>
 
-                  <ul className="space-y-3 mb-8">
+                  <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 mb-8">
                     {sector.features.map((feature, i) => (
                       <li key={i} className="flex items-start gap-3">
                         <div className="w-5 h-5 rounded-full bg-teal-100 flex items-center justify-center flex-shrink-0 mt-0.5">
@@ -180,18 +180,6 @@ const SecteursPage = () => {
                     Demander un devis
                     <ChevronRight size={18} />
                   </Link>
-                </div>
-
-                {/* Image */}
-                <div className={`${index % 2 === 1 ? 'lg:order-1' : ''}`}>
-                  <div className="relative rounded-3xl overflow-hidden img-zoom aspect-[4/3]">
-                    <img
-                      src={sector.image}
-                      alt={sector.name}
-                      className="w-full h-full object-cover"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/20 to-transparent" />
-                  </div>
                 </div>
               </div>
             ))}
